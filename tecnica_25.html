@@ -1,0 +1,290 @@
+<html>
+<title>Manual Área Técnica</title>
+<head>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<style>
+body {font-family: "Arial Narrow", Arial, sans-serif;}
+.titulo {font-size:80px;}
+.subtitulo {font-size:40px;}
+.tith3 {font-size:20px;}
+.normal {font-size:20px;}
+.centrado {text-align:center;}
+.izquierda {text-align:justify;margin-left:2%;width:96%;}
+.pie {bottom:0;width:100vw;position:fixed;left:0;}
+.imgenc {top:0;width:100vw;position:fixed;left:0;right:0;}
+.imghome {top:2;position:fixed;left:auto;right:10px;}
+.titenc {color:white;font-size:60px;top:60;position:fixed;left:45%;right:0;}
+.piecont {bottom:30px;position:fixed;right:50;font-size:20px;color:white;}
+.piereg {bottom:30px;position:fixed;left:50;font-size:20px;color:white;}
+a {color:black;text-decoration: none;}
+.dropbtn {color: white;background:transparent;padding: 6px;font-size: 20px;border: none;cursor: pointer;top: 5px;left:5px;position:fixed;}
+.dropbtn:hover, .dropbtn:focus {background-color: #2980B9;}
+.dropdown {position: relative;display: inline-block;top:10px;left:10px;}
+.dropdown-content {display: none;position: absolute;background-color: #f1f1f1;min-width: 260px;overflow: auto;box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);z-index: 1;}
+.dropdown-content a {color: black;padding: 2px 6px;text-decoration: none;display: block;}
+.dropdown a:hover {background-color: #ddd;}
+.show {display: block;}
+
+.dropdown-container {
+  display: none;
+  padding-left: 18px;
+}
+
+/* Optional: Style the caret down icon */
+.fa-caret-down {
+  float: right;
+  padding-right: 8px;
+}
+.dropdown-btn {
+  padding: 6px 8px 6px 6px;
+  text-decoration: none;
+  /*font-size: 20px;*/
+  color: black;
+  display: block;
+  border: none;
+  background: none;
+  width: 100%;
+  text-align: left;
+  cursor: pointer;
+  outline: none;
+}
+.dropdown-btn:hover {
+  color: blue; /*#f1f1f1;*/
+}
+</style>
+</head>
+<body >
+<div class="imgenc">
+<img src="img/encabezado.png" >
+</div>
+<div class="dropdown">
+  <button onclick="myFunction()" class="dropbtn">&#9776; </button>
+  <div id="myDropdown" class="dropdown-content">
+
+    <a href="tecnica_1.html">Conectarse</a>
+    <a href="tecnica_2.html">Home</a>
+    <a href="tecnica_3.html">Opciones Home</a>
+    <a href="tecnica_4.html">Opciones Izquierdas Home</a>
+	<button class="dropdown-btn"><span>Configuración de Reservas</span>
+		<i class="fa fa-caret-down"></i>
+	</button>
+	<div class="dropdown-container">
+		<a href="tecnica_5.html">Configuración de Reservas</a>	  
+		<a href="tecnica_6.html">Pantalla Crear Registro</a>
+		<a href="tecnica_7.html">Tipo de Seguro</a>
+		<a href="tecnica_8.html">Editar Registro de Reserva</a>
+		<a href="tecnica_9.html">Gastos y Utilidad</a>
+		<a href="tecnica_10.html">Primas de Tarifa y Riesgo</a>
+		<a href="tecnica_11.html">Pantalla de Crear Registro</a>
+		<a href="tecnica_12.html">Pantalla de Edición plan Coberturas</a>
+		<a href="tecnica_13.html">Factores por Edad</a>
+		<a href="tecnica_14.html">Factores por Suficiencia</a>
+		<a href="tecnica_15.html">Pantalla de Edición</a>
+		<a href="tecnica_16.html">Configuración Contable</a>
+	</div>
+
+	<button class="dropdown-btn"><span>Cálculo de Reservas Tecnicas</span>
+		<i class="fa fa-caret-down"></i>
+	</button>
+	<div class="dropdown-container">
+		<a href="tecnica_17.html">Cálculo de Reservas Tecnicas</a>
+		<a href="tecnica_18.html">Resúmen de Reservas</a>
+		<a href="tecnica_19.html">Reservas de Acc. y Enfermedades</a>
+    </div>
+	<button class="dropdown-btn"><span>Tablas de Mortalidad</span>
+		<i class="fa fa-caret-down"></i>
+	</button>
+	<div class="dropdown-container">
+		<a href="tecnica_20.html">Tabla de Mortalidad</a>
+		<a href="tecnica_21.html">Tabla de Mortalidad - Crear</a>
+	</div>
+    <a href="tecnica_22.html">Valores Conmutados</a>
+	<button class="dropdown-btn"><span>Reportes Generales</span>
+		<i class="fa fa-caret-down"></i>
+	</button>
+	<div class="dropdown-container">
+		<a href="tecnica_23.html">Reportes</a>
+		<a href="tecnica_24.html">Archivos a Descargar</a>
+	</div>
+	<button class="dropdown-btn"><span>Entregas para la CNSF</span>
+		<i class="fa fa-caret-down"></i>
+	</button>
+	<div class="dropdown-container">
+		<a href="tecnica_25.html">Listado de Entregas CNSF</a>
+		<a href="tecnica_26.html">Pantalla de Crear Entrega</a>
+		<a href="tecnica_27.html">Lista Tipos de Entrega</a>
+		<a href="tecnica_28.html">Plantillas de Archivo TXT</a>
+	</div>
+	<button class="dropdown-btn"><span>Reservas IBNR y GAS</span>
+		<i class="fa fa-caret-down"></i>
+	</button>
+	<div class="dropdown-container">
+		<a href="tecnica_29.html">Reservas IBNR y GAS</a>
+		<a href="tecnica_30.html">Siniestros Valuados</a>
+		<a href="tecnica_31.html">Matriz Original</a>
+		<a href="tecnica_32.html">Siniestralidad</a>
+		<a href="tecnica_33.html">Siniestralidad Acumulada</a>
+		<a href="tecnica_34.html">Factores de Desarrollo</a>
+		<a href="tecnica_35.html">Acumulada</a>
+		<a href="tecnica_36.html">Sin. Acum. Futura</a>
+		<a href="tecnica_37.html">Sin. Futura Reserva</a>
+	</div>
+  </div>
+</div><div class="imghome">
+<a href="Manual Area Tecnica.html"><img src="img/home.png" width="100px"></a>
+</div>
+<div class="titenc"><b>
+MÓDULO ÁREA TÉCNICA
+</b>
+</div>
+
+<br><br><br><br><br><br><br><br><br><br>
+<div class="tith3 izquierda">
+<b>
+PASO 16 LISTADO DE ENTREGAS CSNF<br><br>
+AL INGRESAR A ESTE MENÚ, OBSERVAMOS UNA TABLA EDITABLE DONDE SE MUESTRAN LOS CODIGOS, NOMBRES, TIPO DE ENTREGA, TOTAL DE DÍAS, FECHAS LIMTE Y HIPERVINCULOS PARA VISUALIZAR A DETALLE, COPIAR, EDITAR O ELIMINAR ALGUN REGISTRO.<br><br>
+AL IR A LA PARTE INFERIOR MUESTRA LOS DATOS DE LA ENTREGA SELECCIONADA, PARA TENER MAS INFORMACIÓN DE ESTA.<br><br>
+TAMBIEN SE PUEDE VER EL BOTON IMPRIMIR CON EL CUAL SE GENERA EL REPORTE SOLICITADO, AL PRESIONAR ESTE BOTON SE REDIRIGE A OTRAS PANTALLAS EN UNA DE ELLAS DEBERAS CARGAR UN ARCHIVO CON FORMATO TXT EL CUAL SE UTILIZARA PARA REALIZAR UN FILTRO PARA EL REPORTE DE VIDA GRUPO.
+</div>
+<br><br>
+<div class="centrado">
+<img src="img/paso16.png" width="80%">
+</div>
+</b>
+
+<br><br><br><br><br><br><br><br><br><br>
+<div class="tith3 izquierda">
+<b>
+PARA INCIAR CON EL PROCESO DE LA RUTINA DAR CLIC EN EL BOTÓN "CALCULAR RUTINA" Y PUEDA VISUALIZARSE LA VENTANA PARA LA CARGA DEL TXT Y FINALMENTE DAR CLIC EN EL BOTON "PROCESAR RUTINA"<br><br>
+</div>
+<br><br>
+<div class="centrado">
+<img src="img/rutina_1.png" width="80%">
+</div>
+</b>
+
+<br><br><br><br>
+<div class="tith3 izquierda">
+<b>
+POSTERIOR SE DEBE INGRESAR LOS PARAMETROS DE CONFIGURACIÓN EN EL CAMPO "TIPO DE ENTREGRA" Y EL RANGO DE FECHAS PARA CONTINUAR CON EL FLUJO<br><br>
+</div>
+<div class="centrado">
+<img src="img/rutina_3.png" width="80%">
+</div>
+</b>
+
+
+<br><br>
+<div class="tith3 izquierda">
+<b>
+UNA VEZ QUE SE PROCESAN LOS PARAMETROS SE TIENE UNA PREVISULIZACIÓN DE LAS PÓLIZAS A UTILIZAR, SE PUEDE SELECIONAR EL REGISTRO A TRABAJAR CON EL CHECK BOX DEL LADO DERECHO Y SE HABILITA EN LA PARTE INFERIOR EL APARTADO DE "FILTRAR POLIZAS" ASÍ COMO EL BOTÓN DE "CARGAR PÓLIZA"<br><br>
+</div>
+<div class="centrado">
+<img src="img/rutina_4.png" width="80%">
+</div>
+</b>
+
+<br><br>
+<div class="tith3 izquierda">
+<b>
+EL BOTÓN "CARGAR PÓLIZA" DESPLIEGA UNA VENTANA EMERGENTE PARA LA CARGA DEL TXT CON EL CONSECUTIVO<br><br>
+</div>
+<div class="centrado">
+<img src="img/rutina_5.png" width="80%">
+</div>
+</b>
+
+<br><br>
+<div class="tith3 izquierda">
+<b>
+UNA VEZ QUE CONCLUYE CON LA CARGA SE VISUALIZA EL MENSAJE DE CONFIRMACIÓN DE REGISTROS Y PREVISUALIZACIÓN DE LOS REGISTROS CARGADOS<br><br>
+</div>
+<div class="centrado">
+<img src="img/rutina_6.png" width="80%">
+</div>
+</b>
+
+<br><br>
+<div class="tith3 izquierda">
+<b>
+AHORA SE PUEDE DAR CLIC EN EL BOTÓN "GENERAR REPORTE"<br><br>
+</div>
+<div class="centrado">
+<img src="img/rutina_7.png" width="80%">
+</div>
+</b>
+
+<br><br>
+<div class="tith3 izquierda">
+<b>
+EN LA SECCIÓN "ESTATUS DE EJECUCIÓN" SE PUEDE IR MONITORIEANDO EL ESTATUS HASTA SU FINALIZACIÓN<br><br>
+</div>
+<div class="centrado">
+<img src="img/rutina_8.png" width="80%">
+</div>
+</b>
+
+
+
+<br><br>
+<div class="tith3 izquierda">
+<b>
+EN LA SECCIÓN "SELECCIONE PARA DESCARGAR" SE PODRÁ DESCARGAR EL REPORTE<br><br>
+</div>
+<div class="centrado">
+<img src="img/rutina_9.png" width="80%">
+</div>
+</b>
+
+
+<br><br><br><br><br><br><br><br><br><br>
+<div class="piecont"><b>
+<a href="tecnica_26.html">Continuar ...</a></b>
+</div>
+<div class="piereg"><b>
+<a href="tecnica_24.html">Regresar</a></b>
+</div>
+<script>
+/* When the user clicks on the button, 
+toggle between hiding and showing the dropdown content */
+function myFunction() {
+  document.getElementById("myDropdown").classList.toggle("show");
+}
+
+// Close the dropdown if the user clicks outside of it
+window.onclick = function(event) {
+  if (!event.target.matches('.dropbtn')) {
+  if (event.target.matches('.dropdown-btn')) {  
+    var dropdowns = document.getElementsByClassName("dropdown-content");
+    var i;
+    for (i = 0; i < dropdowns.length; i++) {
+      var openDropdown = dropdowns[i];
+      if (openDropdown.classList.contains('show')) {
+        openDropdown.classList.remove('show');
+      }
+    }
+  }
+  }
+}
+
+/* Loop through all dropdown buttons to toggle between hiding and showing its dropdown content - This allows the user to have multiple dropdowns without any conflict */
+var dropdown = document.getElementsByClassName("dropdown-btn");
+var i;
+
+for (i = 0; i < dropdown.length; i++) {
+  dropdown[i].addEventListener("click", function() {
+    this.classList.toggle("active");
+    var dropdownContent = this.nextElementSibling;
+    if (dropdownContent.style.display === "block") {
+      dropdownContent.style.display = "none";
+    } else {
+      dropdownContent.style.display = "block";
+    }
+  });
+}
+</script>
+
+
+</body>
+</html>
+
